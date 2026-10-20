@@ -1,5 +1,3 @@
-# `Defaults` Flags
-
 Some Aqua WebKit settings can be changed via `defaults write` commands on the command line.
 
 ## Shared Cookies
